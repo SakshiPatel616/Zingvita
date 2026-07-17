@@ -1,0 +1,25 @@
+# Maven
+target/
+
+# Eclipse
+bin/
+.settings/
+.project
+.classpath
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+
+# IntelliJ
+.idea/
+*.iml
+
+src/main/resources/config.properties
